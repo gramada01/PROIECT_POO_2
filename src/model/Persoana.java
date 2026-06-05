@@ -13,4 +13,11 @@ public abstract class Persoana {
     public void setNume(String nume) { this.nume = nume; }
     public String getPrenume() { return prenume; }
     public void setPrenume(String prenume) { this.prenume = prenume; }
+
+    public String getNumeComplet() {
+        return prenume + " " + nume;
+    }
+
+    @Override
+    public abstract String toString();
 }
